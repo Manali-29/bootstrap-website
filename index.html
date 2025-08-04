@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="bg">
+        <!-- <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid" style="height: 60px;">
+                <a class="navbar-brand fs-1 ms-3" href="#">KAIRA</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 d-flex justify-content-around l1" style="width: 800px;">
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                HOME
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">HOME LAYOUt 1</a></li>
+                                <li><a class="dropdown-item" href="#">HOME LAYOUT 2</a></li>
+                                <li><a class="dropdown-item" href="#">HOME LAYOUT 3</a></li>
+                                <li><a class="dropdown-item" href="#">HOME LAYOUT 4</a></li>
+                                <li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                SHOP
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">SHOP SIDEBAR</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP THREE COLUMN</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP THREE COLUMN WIDE</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP FOUR COLUMN</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP FOUR COLUMN WIDE</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP SIX COLUMN </a></li>
+                                <li><a class="dropdown-item" href="#">SHOP SIX COLUMN WIDE</a></li>
+                                <li><a class="dropdown-item" href="#">SINGLE PRODUCT</a></li>
+                                <li><a class="dropdown-item" href="#">SINGLE PRODUCT V2</a></li>
+                                <li>
+
+                            </ul>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                BLOG
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">BLOG CLASSIC</a></li>
+                                <li><a class="dropdown-item" href="#">BLOG GRID WITH SIDEBAR</a></li>
+                                <li><a class="dropdown-item" href="#">BLOG GRID FOUR COLUMN</a></li>
+                                <li><a class="dropdown-item" href="#">BLOG NO SIDEBAR</a></li>
+                                <li><a class="dropdown-item" href="#">BLOG RIGHT SIDEBAR</a></li>
+                                <li><a class="dropdown-item" href="#">SINGLE POST</a></li>
+                                <li><a class="dropdown-item" href="#">SINGLE POST NO SIDEBAR</a></li>
+                                <li>
+
+                            </ul>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                PAGES
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">ABOUT</a></li>
+                                <li><a class="dropdown-item" href="#">CART</a></li>
+                                <li><a class="dropdown-item" href="#">CHECKOUT</a></li>
+                                <li><a class="dropdown-item" href="#">COMING SOON</a></li>
+                                <li><a class="dropdown-item" href="#">CONTACT</a></li>
+                                <li><a class="dropdown-item" href="#">ERROR PAGE</a></li>
+                                <li><a class="dropdown-item" href="#">FAQS</a></li>
+                                <li><a class="dropdown-item" href="#">MY ACCOUNT</a></li>
+                                <li><a class="dropdown-item" href="#">ORDER TRACKING</a></li>
+                                <li><a class="dropdown-item" href="#">WISHLIST</a></li>
+
+                            </ul>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">BLOG</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">CONTACT</a>
+                        </li>
+                    </ul>
+                    <ul class=" navbar-nav d-flex justify-content-around fw-bold" style="width: 300px;">
+                        <li class="nav-item">
+                            <a class="nav-link " href="#">Wishlist (0)</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Cart (0)</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fa fa-search"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav> -->
+
+        <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+            <div class="container-fluid py-2">
+                <!-- Brand -->
+                <a class="navbar-brand fs-1 ms-3" href="#">KAIRA</a>
+
+                <!-- Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar Links -->
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <!-- Left Navigation -->
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3 text-center">
+
+                        <!-- HOME -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                HOME
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">HOME LAYOUT 1</a></li>
+                                <li><a class="dropdown-item" href="#">HOME LAYOUT 2</a></li>
+                                <li><a class="dropdown-item" href="#">HOME LAYOUT 3</a></li>
+                                <li><a class="dropdown-item" href="#">HOME LAYOUT 4</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- SHOP -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                SHOP
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">SHOP SIDEBAR</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP THREE COLUMN</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP THREE COLUMN WIDE</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP FOUR COLUMN</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP FOUR COLUMN WIDE</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP SIX COLUMN</a></li>
+                                <li><a class="dropdown-item" href="#">SHOP SIX COLUMN WIDE</a></li>
+                                <li><a class="dropdown-item" href="#">SINGLE PRODUCT</a></li>
+                                <li><a class="dropdown-item" href="#">SINGLE PRODUCT V2</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- BLOG -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                BLOG
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">BLOG CLASSIC</a></li>
+                                <li><a class="dropdown-item" href="#">BLOG GRID WITH SIDEBAR</a></li>
+                                <li><a class="dropdown-item" href="#">BLOG GRID FOUR COLUMN</a></li>
+                                <li><a class="dropdown-item" href="#">BLOG NO SIDEBAR</a></li>
+                                <li><a class="dropdown-item" href="#">BLOG RIGHT SIDEBAR</a></li>
+                                <li><a class="dropdown-item" href="#">SINGLE POST</a></li>
+                                <li><a class="dropdown-item" href="#">SINGLE POST NO SIDEBAR</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- PAGES -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                PAGES
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">ABOUT</a></li>
+                                <li><a class="dropdown-item" href="#">CART</a></li>
+                                <li><a class="dropdown-item" href="#">CHECKOUT</a></li>
+                                <li><a class="dropdown-item" href="#">COMING SOON</a></li>
+                                <li><a class="dropdown-item" href="#">CONTACT</a></li>
+                                <li><a class="dropdown-item" href="#">ERROR PAGE</a></li>
+                                <li><a class="dropdown-item" href="#">FAQS</a></li>
+                                <li><a class="dropdown-item" href="#">MY ACCOUNT</a></li>
+                                <li><a class="dropdown-item" href="#">ORDER TRACKING</a></li>
+                                <li><a class="dropdown-item" href="#">WISHLIST</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- BLOG + CONTACT Static Links -->
+                        <li class="nav-item">
+                            <a class="nav-link fw-bold" href="#">BLOG</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-bold" href="#">CONTACT</a>
+                        </li>
+                    </ul>
+
+                    <!-- Right Side Buttons -->
+                    <ul class="navbar-nav ms-lg-0 d-flex gap-3 text-center fw-bold">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Wishlist (0)</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Cart (0)</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fa fa-search"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <section>
+            <div class="container mt-5 pt1">
+                <div class="display-3 text-center fw-normal">New Collections</div>
+                <div class="pt">
+                    <p class="container-fluid text-center mt-3 ">Lorem ipsum dolor sit amet consectetur, adipisicing
+                        elit.
+                        Soluta praesentium quos facere magnam porro eius, nemo consectetur ea dolor itaque aliquid
+                        quibusdam
+                        dolorum tenetur quo architecto, vitae harum beatae unde? Iusto quae unde ut dolorem temporibus
+                        ad
+                        quaerat quo, consectetur nesciunt praesentium itaque voluptates magni nulla, mollitia cum harum.
+                        Commodi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container d-flex justify-content-around mt-5">
+                <div class="card" style="width: 23rem;border: none;">
+                    <img src="images/banner-image-1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body bg">
+                        <h5 class="card-title fs-2">Soft leather jackets</h5>
+                        <p class="card-text" style="color: darkgray;">Scelerisque duis aliquam qui lorem ipsum dolor
+                            amet, consectetur adipiscing
+                            elit.
+                        </p>
+                    </div>
+                    <div class="card-body bg">
+                        <a href="#" class="card-link" style="color: black;">DISCOVER NOW</a>
+
+                    </div>
+                </div>
+
+                <div class="card" style="width: 23rem;border: none;">
+                    <img src="images/banner-image-2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body bg">
+                        <h5 class="card-title fs-2">Soft leather jackets</h5>
+                        <p class="card-text" style="color: darkgray;">Scelerisque duis aliquam qui lorem ipsum dolor
+                            amet, consectetur adipiscing
+                            elit.
+                        </p>
+                    </div>
+                    <div class="card-body bg">
+                        <a href="#" class="card-link" style="color: black;">DISCOVER NOW</a>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 23rem;border: none;">
+                    <img src="images/banner-image-3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body bg">
+                        <h5 class="card-title fs-2">Soft leather jackets</h5>
+                        <p class="card-text" style="color: darkgray;">Scelerisque duis aliquam qui lorem ipsum dolor
+                            amet, consectetur adipiscing
+                            elit.
+                        </p>
+                    </div>
+                    <div class="card-body bg">
+                        <a href="#" class="card-link" style="color: black;">DISCOVER NOW</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <section>
+        <div class="contanier m-5">
+            <div class="row">
+                <div class="conatiner col text-center">
+                    <i class="fa fa-window-maximize" style="font-size: 28px;"></i>
+                    <div class="h2">Book An Appointment</div>
+                    <p style="color: darkgray;">
+                        At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+                    </p>
+                </div>
+                <div class="conatiner col text-center">
+                    <i class="fa fa-shopping-bag" style="font-size:28px"></i>
+                    <div class="h2">Pick up in store</div>
+                    <p style="color: darkgray;">
+                        At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+                    </p>
+                </div>
+                <div class="conatiner col text-center">
+                    <i class="fa fa-gift" style="font-size:29px"></i>
+                    <div class="h2">Special packaging</div>
+                    <p style="color: darkgray;">
+                        At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+                    </p>
+                </div>
+                <div class="conatiner col text-center">
+                    <i class="fas fa-sync-alt" style="font-size: 28px;"></i>
+
+                    <div class="h2">free global returns</div>
+                    <p style="color: darkgray;">
+                        At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container d-flex justify-content-around mt-5">
+            <div class="card" style="width: 23rem;border: none;">
+                <img src="images/cat-item1.jpg" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <a href="#" class="card-link" style="color: black; text-decoration: none;">SHOP FOR MEN</a>
+
+                </div>
+            </div>
+
+            <div class="card" style="width: 23rem;border: none;">
+                <img src="images/cat-item2.jpg" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <a href="#" class="card-link" style="color: black; text-decoration: none;">SHOP FOR WOMEN</a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 23rem;border: none;">
+                <img src="images/cat-item3.jpg" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <a href="#" class="card-link" style="color: black;text-decoration: none;">SHOP FOR ACCESORIES</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container mt-5">
+            <div class="d-flex justify-content-between">
+                <h2>OUR NEW ARRIVAL</h2>
+                <a href="#" style="color: black;">View all products</a>
+            </div>
+            <div class="container d-flex justify-content-around">
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">SHOP FOR MEN</a>
+
+                    </div>
+                </div>
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">SHOP FOR MEN</a>
+
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">SHOP FOR WOMEN</a>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-4.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black;text-decoration: none;">SHOP FOR
+                            ACCESORIES</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- <section>
+        <div class="container bg">
+            <div class="row">
+                <div class="col-md-6"><img src="images/single-image-2.jpg" class=" img-fluid" /></div>
+                <div class="col-md-6 dis1">
+                    <h1>Classic winter collection</h1>
+                    <p style="color: darkgray;">Dignissim lacus, turpis ut suspendisse vel tellus. Turpis purus, gravida
+                        orci, fringilla a. Ac
+                        sed eu fringilla odio mi. Consequat pharetra at magna imperdiet cursus ac faucibus sit libero.
+                        Ultricies quam nunc, lorem sit lorem urna, pretium aliquam ut. In vel, quis donec dolor id in.
+                        Pulvinar commodo mollis diam sed facilisis at cursus imperdiet cursus ac faucibus sit faucibus
+                        sit libero.</p>
+                    <a href="#" class="btn"
+                        style="width: 200px;height: 40px; background-color: black;color: white;">Shop
+                        Collection</a>
+                </div>
+            </div>
+
+        </div>
+    </section> -->
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Image Column -->
+                <div class="col-12 col-md-6 mb-4 mb-md-0">
+                    <img src="images/single-image-2.jpg" alt="Winter Collection" class="img-fluid rounded w-100">
+                </div>
+
+                <!-- Text Column -->
+                <div class="col-12 col-md-6 text-center">
+                    <h1 class="mb-4">Classic Winter Collection</h1>
+                    <p class="text-secondary mb-4" style="color: darkgray;">
+                        Dignissim lacus, turpis ut suspendisse vel tellus. Turpis purus, gravida
+                        orci, fringilla a. Ac sed eu fringilla odio mi. Consequat pharetra at magna imperdiet cursus ac
+                        faucibus sit libero.
+                        Ultricies quam nunc, lorem sit lorem urna, pretium aliquam ut. In vel, quis donec dolor id in.
+                        Pulvinar commodo mollis diam sed facilisis at cursus imperdiet cursus ac faucibus sit faucibus
+                        sit libero.
+                    </p>
+                    <a href="#" class="btn btn-dark px-4 py-2">Shop Collection</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container mt-5">
+            <div class="d-flex justify-content-between">
+                <h2>Best Selling Items</h2>
+                <a href="#" style="color: black;">VIEW ALL PRODUCTS</a>
+            </div>
+            <div class="container d-flex justify-content-around">
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-4.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">DARK FLORISH
+                            ONEPIECE</a>
+                        <p>₹700.00</p>
+
+                    </div>
+                </div>
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-5.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">BAGGY SHIRT</a>
+                        <p>₹800.00</p>
+
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-6.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">COTTON OF
+                            WHITE-SHIRT</a>
+                        <p>₹1000.00</p>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-7.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black;text-decoration: none;">HANDMADE CROP
+                            SWETER</a>
+                        <p>₹1500.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg1 d-flex align-items-center">
+        <div class="container-fluid">
+            <img src="images/video-image.jpg" alt="Text Pattern" class="img-fluid">
+        </div>
+    </section>
+
+
+
+    <div class="container-fluid  bg my-4 mt-5   ">
+
+        <div id="carouselExampleDark" class="carousel carousel-dark slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="10000" style="height: 300px;">
+                    <!-- <img src="..." class="d-block w-100" alt="..."> -->
+
+                    <!-- Instead of image, div with style and min-height -->
+                    <div style="min-height: 140px;">
+                        <div class="carousel-caption d-block">
+                            <h3>WE LOVE GOOD COMPLIMENT</h3>
+                            <p class="display-5">"More than expected crazy soft,
+                                flexible and best fitted white
+                                simple denim shirt."</p>
+                        </div>
+                    </div><!-- end of div style min-height: 140px; -->
+                </div>
+                <div class="carousel-item" data-bs-interval="2000" style="height: 300px;">
+                    <!-- Instead of image, div with style and min-height -->
+                    <div style="min-height: 140px;">
+                        <div class="carousel-caption d-block">
+                            <h3>WE LOVE GOOD COMPLIMENT</h3>
+                            <p class="display-5"> "Best fitted white denim shirt,
+                                more than expected crazy soft,
+                                flexible.</p>
+                        </div>
+                    </div><!-- end of div style min-height: 140px; -->
+                </div>
+                <div class="carousel-item">
+                    <!-- Instead of image, div with style and min-height -->
+                    <div style="height: 300px;">
+                        <div class="carousel-caption d-block">
+                            <h3>WE LOVE GOOD COMPLIMENT</h3>
+                            <p class="display-5">"Best fitted white denim shirt,
+                                more than expected crazy soft,
+                                flexible.</p>
+                        </div>
+                    </div><!-- end of div style min-height: 140px; -->
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+
+    </div><!-- end .container -->
+    <section>
+        <div class="container mt-5">
+            <div class="d-flex justify-content-between">
+                <h2>You May Also Like</h2>
+                <a href="#" style="color: black;">VIEW ALL PRODUCTS</a>
+            </div>
+            <div class="container d-flex justify-content-around">
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-5.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">DARK FLORISH
+                            ONEPIECE</a>
+                        <p>₹650.00</p>
+
+                    </div>
+                </div>
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-6.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">BAGGY SHIRT</a>
+                        <p>₹890.00</p>
+
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-10.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black; text-decoration: none;">COTTON OF
+                            WHITE-SHIRT</a>
+                        <p>₹2000.00</p>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;border: none;">
+                    <img src="images/product-item-7.jpg" class="card-img-top" alt="...">
+                    <div class="card-body ">
+                        <a href="#" class="card-link" style="color: black;text-decoration: none;">HANDMADE CROP
+                            SWETER</a>
+                        <p>₹1500.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container mt-5">
+            <div class="d-flex justify-content-between">
+                <h2>Read Blog Posts</h2>
+                <a href="#" style="color: black;">VIEW ALL</a>
+            </div>
+            <div class="container d-flex justify-content-around">
+                <div class="card" style="width: 25rem;border: none;">
+                    <img src="images/post-image1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body bg">
+                        <p style="color: darkgray;">Fashion / jul 11, 2022</p>
+                        <h5 class="card-title fs-2">How to look outstanding in pastel</h5>
+                        <p class="card-text" style="color: darkgray;">Dignissim lacus,turpis ut suspendisse vel
+                            tellus.Turpis purus,gravida
+                            orci,fringilla....
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="card" style="width: 25rem;border: none;">
+                    <img src="images/post-image2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body bg">
+                        <p style="color: darkgray;">Fashion / jul 11, 2022</p>
+                        <h5 class="card-title fs-2">Top 10 fashion trend for summer</h5>
+                        <p class="card-text" style="color: darkgray;">Turpis purus, gravida orci, fringilla dignissim
+                            lacus, turpis ut
+                            suspendisse vel tellus...
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="card" style="width: 25rem;border: none;">
+                    <img src="images/post-image3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body bg">
+                        <p style="color: darkgray;">Fashion / jul 11, 2022</p>
+                        <h5 class="card-title fs-2">Crazy fashion with unique moment</h5>
+                        <p class="card-text" style="color: darkgray;">Turpis purus, gravida orci, fringilla dignissim
+                            lacus, turpis ut
+                            suspendisse vel tellus..
+                        </p>
+                    </div>
+
+                </div>
+    </section>
+    <section>
+        <div class="container-fluid">
+            <div class="row m-5">
+                <div class="col"><img src="images/logo1.png" alt="" class="brand1"></div>
+                <div class="col"><img src="images/logo2.png" alt="" class="brand1"></div>
+                <div class="col"><img src="images/logo3.png" alt="" class="brand1"></div>
+                <div class="col"><img src="images/logo4.png" alt="" class="brand1"></div>
+                <div class="col"><img src="images/logo5.png" alt="" class="brand1"></div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid bg c2">
+            <div class="row">
+                <div class="row-md-6 h1 text-center mb-4"> Sign Up for our newsletter </div>
+                <div class="row-md-6 c3">
+                    <input type="text" id="email" name="email" placeholder="YOUR EMAIL ADDRESS"
+                        style="height: 45px;border-radius: 10px;">
+                    <div class="btn btn-dark mt-3" style="height: 45px;">Sign In</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col"><img src="images/insta-item1.jpg" width="220px" alt="" /></div>
+                <div class="col"><img src="images/insta-item2.jpg" width="220px" alt="" /></div>
+                <div class="col"><img src="images/insta-item3.jpg" width="220px" alt="" /></div>
+                <div class="col"><img src="images/insta-item4.jpg" width="220px" alt="" /></div>
+                <div class="col"><img src="images/insta-item5.jpg" width="220px" alt="" /></div>
+                <div class="col"><img src="images/insta-item6.jpg" width="220px" alt="" /></div>
+            </div>
+            <div class="row">
+                <div class="col follow">
+                    <div class="btn btn-dark ">Follow us on Insragram</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="text-center text-lg-start text-muted bg-light pt-4">
+        <!-- Section: Links  -->
+        <section class="">
+            <div class="container text-center text-md-start mt-4">
+                <div class="row mt-3">
+                    <!-- Logo and Description -->
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">
+                            <i class="fas fa-gem me-2"></i>KAIRA
+                        </h6>
+                        <p>
+                            Gravida massa volutpat aenean odio. Amet, turpis erat nullam fringilla elementum diam in.
+                            Nisi, purus vitae, ultrices nunc. Sit ac sit suscipit hendrerit.
+                        </p>
+                        <div>
+                            <a href="#" class="me-3 text-reset"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="me-3 text-reset"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="me-3 text-reset"><i class="fab fa-google"></i></a>
+                            <a href="#" class="me-3 text-reset"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="me-3 text-reset"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="me-3 text-reset"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Quick Links</h6>
+                        <p><a href="#!" class="text-reset">Home</a></p>
+                        <p><a href="#!" class="text-reset">About</a></p>
+                        <p><a href="#!" class="text-reset">Service</a></p>
+                        <p><a href="#!" class="text-reset">Single Item</a></p>
+                        <p><a href="#!" class="text-reset">Contact</a></p>
+                    </div>
+
+                    <!-- Help & Info -->
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Help & Info</h6>
+                        <p><a href="#!" class="text-reset">Tracking Your Order</a></p>
+                        <p><a href="#!" class="text-reset">Return + Exchanges</a></p>
+                        <p><a href="#!" class="text-reset">Shipping + Delivery</a></p>
+                        <p><a href="#!" class="text-reset">Contact Us</a></p>
+                        <p><a href="#!" class="text-reset">Find Us Easy</a></p>
+                        <p><a href="#!" class="text-reset">FAQs</a></p>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Contact Us</h6>
+                        <p>Do you have any questions or suggestions?</p>
+                        <p><i class="fas fa-envelope me-2"></i> contact@yourcompany.com</p>
+                        <p>Do you need support? Give us a call</p>
+                        <p><i class="fas fa-phone me-2"></i> +43 720 11 52</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-4" />
+
+        <!-- Bottom Info -->
+        <div class="container pb-3">
+            <div class="row text-center text-md-start align-items-center">
+                <!-- Shipping and Payment -->
+                <div class="col-12 col-md-6 mb-2 mb-md-0">
+                    <p class="mb-0">
+                        We ship with:
+                        <img src="images/arct-icon.png" alt="Arct" class="mx-1" style="height: 20px;">
+                        <img src="images/dhl-logo.png" alt="DHL" class="mx-1" style="height: 20px;">
+                        &nbsp; Payment Option:
+                        <img src="images/visa-card.png" alt="Visa" class="mx-1" style="height: 20px;">
+                        <img src="images/paypal-card.png" alt="PayPal" class="mx-1" style="height: 20px;">
+                        <img src="images/master-card.png" alt="MasterCard" class="mx-1" style="height: 20px;">
+                    </p>
+                </div>
+
+                <!-- Copyright -->
+                <div class="col-12 col-md-6 text-md-end">
+                    <small class="text-muted">
+                        © 2022 Kaira. All rights reserved. Design by
+                        <a href="#" class="text-decoration-none text-reset">TemplatesJungle</a>,
+                        Distributed by <a href="#" class="text-decoration-none text-reset">ThemeWagon</a>
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

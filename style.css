@@ -1,0 +1,90 @@
+.l1 li:hover{
+    font-weight: 500;
+}
+.pt{
+    color: darkgray;
+    
+
+}
+.pt1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg{
+    background-color: #F1F1F0;
+}
+.dis1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.dis1 p{
+    width: 400px;
+}
+.dis1 h1{
+    width: 400px;
+}
+
+
+.ic{
+    display: flex;
+    justify-content: space-around;
+    margin: 50px;
+    
+}
+.brand1{
+    height: 100px;
+    width: 150px;
+}
+
+
+.video{
+    margin-left: 40%;
+    margin-top: 15%;
+    animation: routate 10s infinite;
+}
+
+@keyframes routate {
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.c2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    background-image: url(images/pattern-bg.png);
+
+}
+.c3{
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    margin-bottom: 40px;
+    
+}
+.x{
+    display: flex;
+    justify-content: center;
+}
+.j1{
+    padding-bottom: 40px;
+}
+#email::placeholder{
+    padding-left: 15px;
+}
+.follow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 20px;
+}
